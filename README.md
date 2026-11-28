@@ -1,6 +1,6 @@
 # AR-Rahman Android prototype
 
-An offline-first Android land-drawing prototype with Bengali user-interface labels.
+An offline-first Android land-drawing prototype.
 
 ## Current prototype
 - Touch-to-add vertices on a 2D canvas
@@ -16,8 +16,3 @@ An offline-first Android land-drawing prototype with Bengali user-interface labe
 
 ## Build
 Open this folder in Android Studio (recent version), allow Gradle sync, then Build > Build APK(s).
-
-
-## Bengali language
-- Main screen labels and status messages are in Bengali.
-- Bengali glyphs use the Android system sans-serif font fallback. The app does not bundle a separate Bengali font file.
